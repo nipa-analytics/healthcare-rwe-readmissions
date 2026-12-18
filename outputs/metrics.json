@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "followup": 0,
+      "n": 1486,
+      "readmissions": 231,
+      "crude_risk": 0.15545087483176312,
+      "adjusted_risk": 0.1818482703755886,
+      "deaths_in_window": 47
+    },
+    {
+      "followup": 1,
+      "n": 1173,
+      "readmissions": 171,
+      "crude_risk": 0.14578005115089515,
+      "adjusted_risk": 0.11244296265227344,
+      "deaths_in_window": 38
+    }
+  ],
+  "crude_difference": -0.009670823680867968,
+  "adjusted_difference": -0.06940530772331516,
+  "crude_ci95": [
+    -0.03753288150379773,
+    0.018373319197281142
+  ],
+  "adjusted_ci95": [
+    -0.09611349385574944,
+    -0.04325224074840772
+  ],
+  "strata": 8,
+  "minimum_cell_size": 40,
+  "bootstrap_replicates": 1000,
+  "bootstrap_rejected": 0,
+  "synthetic_only": true,
+  "generator_seed": 42,
+  "generated_patients": 3000
+}

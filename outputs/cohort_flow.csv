@@ -1,0 +1,6 @@
+step,excluded,remaining
+Unique index discharges,0,3000
+Under 18,65,2935
+Insufficient capture,111,2824
+Death by landmark,24,2800
+Early readmission,141,2659
